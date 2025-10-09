@@ -99,7 +99,7 @@ Dự án được phát triển và duy trì bởi các thành viên sau:
 | 3| Nguyễn Duy Thông | https://github.com/thonqp | 
 | 4 | Đặng Minh Quang | https://github.com/Quanggatay2005|
 
-❓ Hỗ Trợ & Liên Hệ
+## ❓ Hỗ Trợ & Liên Hệ
 Nếu bạn có bất kỳ câu hỏi nào, đừng ngần ngại:
 
 Tạo một Issue trên repository.
