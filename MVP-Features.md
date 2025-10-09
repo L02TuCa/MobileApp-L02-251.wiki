@@ -67,7 +67,7 @@ Phiên bản **MVP (Minimum Viable Product)** tập trung cung cấp **những t
 3. Duyệt & tải tài liệu  
 4. Tìm kiếm  
 
-**Các tính năng nên có (nice-to-have):
+**Các tính năng nên có (nice-to-have):**
 5. Tagging theo môn học  
 6. Hồ sơ cá nhân cơ bản  
 7. Responsive UI
