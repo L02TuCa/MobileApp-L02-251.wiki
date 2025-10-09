@@ -1,5 +1,7 @@
 # 🧩 MVP Features
 
+![MVP Features](https://github.com/L02TuCa/MobileApp-L02-251/blob/main/MVP_feature.png)
+
 ## 🎯 Mục tiêu của MVP
 Phiên bản **MVP (Minimum Viable Product)** tập trung cung cấp **những tính năng cốt lõi nhất** giúp người dùng:
 - Tìm kiếm, tải lên và chia sẻ tài liệu học tập.
