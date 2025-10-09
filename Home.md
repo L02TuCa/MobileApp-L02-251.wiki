@@ -5,9 +5,12 @@
 ---
 
 ## 🚀 Links
-- [Repository](https://github.com/[your-username]/[project-name])
-- [Documentation Home](Home)
+- [Repository](https://github.com/L02TuCa/MobileApp-L02-251)
+- [Documentation Home](https://github.com/L02TuCa/MobileApp-L02-251/wiki)
 - [Market Research](https://github.com/L02TuCa/MobileApp-L02-251/wiki/Market-Research)
+- [Business Canvas](https://github.com/L02TuCa/MobileApp-L02-251/wiki/Business-Canvas)
+- [MVP Features](https://github.com/L02TuCa/MobileApp-L02-251/wiki/MVP-Features)
+- [User Flow](https://github.com/L02TuCa/MobileApp-L02-251/wiki/User-Flow)
 - [Contributing Guidelines](Contributing-Guide)
 
 ---
