@@ -1,5 +1,4 @@
 User flow cho chức năng tìm kiếm tài liệu:
-![Logo ứng dụng học tập](https://github.com/L02TuCa/MobileApp-L02-251/blob/main/MVP_feature.png)
 
 Open Document Library App
 
