@@ -1,4 +1,22 @@
-# markdown wiki template
+
+---
+
+## 🤝 How to Get Involved
+
+1. **Report a Bug:** Open an issue using the [Bug Report template](https://github.com/[your-username]/[project-name]/issues/new?assignees=&labels=bug&template=bug_report.md)
+2. **Request a Feature:** Suggest a new idea using the [Feature Request template](https://github.com/[your-username]/[project-name]/issues/new?assignees=&labels=enhancement&template=feature_request.md)
+3. **Contribute Code:** Check out our [Contributing Guide](Contributing-Guide) to get started with your first pull request
+4. **Improve Docs:** Help us make this wiki and the README.md better!
+
+---
+
+## 📜 License
+
+This project is licensed under the [License Name] License - see the [LICENSE](https://github.com/[your-username]/[project-name]/blob/main/LICENSE) file for details.
+
+---
+
+*This overview was last updated on [Date].*# markdown wiki template
 
 This is a template to be cloned to quickly set up a repository for keeping documentation in [Markdown](https://en.wikipedia.org/wiki/Markdown).
 
