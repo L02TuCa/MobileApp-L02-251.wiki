@@ -72,4 +72,4 @@ Phiên bản **MVP (Minimum Viable Product)** tập trung cung cấp **những t
 6. Hồ sơ cá nhân cơ bản  
 7. Responsive UI
 
-Những tính năng này đảm bảo **ứng dụng vận hành được, phục vụ đúng mục tiêu chia sẻ tài liệu học tập** và sẵn sàng mở rộng sau khi có phản hồi người dùng thực tế.
+Những tính năng này đảm bảo **ứng dụng vận hành được, phục vụ đúng mục tiêu chia sẻ tài liệu học tập** và sẵn sàng mở rộng sau khi có phản hồi người dùng thực tế.**
