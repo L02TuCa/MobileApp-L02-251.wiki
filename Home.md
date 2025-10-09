@@ -7,7 +7,7 @@
 ## 🚀 Links
 - [Repository](https://github.com/[your-username]/[project-name])
 - [Documentation Home](Home)
-- [Getting Started](Getting-Started)
+- [Market Research](https://github.com/L02TuCa/MobileApp-L02-251/wiki/Market-Research)
 - [Contributing Guidelines](Contributing-Guide)
 
 ---
