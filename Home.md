@@ -1,6 +1,6 @@
 # BK_SHARING
 
-**Slogan:** [Lướt một lần, học vạn môn]
+**Slogan:** Lướt một lần, học vạn môn
 
 ---
 
