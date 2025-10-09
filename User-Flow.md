@@ -75,7 +75,7 @@
 
 - Người dùng quay lại dashboard để tiếp tục thao tác khác hoặc thoát app.
 
-### 🧩 **User flow cho chức năng quản lý tài liệu người dùng (User storage)**
+## 🧩 **User flow cho chức năng quản lý tài liệu người dùng (User storage)**
 
 ![User_storage](https://github.com/L02TuCa/MobileApp-L02-251/blob/main/user%20flow/User_storage.jpg)
 
