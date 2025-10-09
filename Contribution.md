@@ -92,19 +92,12 @@ Chúng tôi luôn mong muốn lắng nghe ý tưởng từ cộng đồng! Để
 ## 🏆 Thành Viên Dự Án
 Dự án được phát triển và duy trì bởi các thành viên sau:
 
-👨‍💻 Nhóm Phát Triển Chính (L02 - 251)
-STT	Họ và Tên	Vai Trò	Công Việc Chính
-1	Nguyễn Văn A (Nhóm Trưởng)	Backend Developer	- Thiết kế kiến trúc hệ thống
-- Phát triển API core
-- Quản lý cơ sở dữ liệu
-2	Trần Thị B	Frontend Developer	- Phát triển giao diện người dùng (React/Flutter)
-- Tối ưu trải nghiệm người dùng (UX/UI)
-3	Lê Văn C	Full-stack Developer	- Hỗ trợ cả Frontend và Backend
-- Tích hợp hệ thống
-- Kiểm thử (Testing)
-4	Phạm Thị D	UI/UX Designer & BA	- Thiết kế giao diện và trải nghiệm người dùng
-- Phân tích nghiệp vụ
-- Viết tài liệu yêu cầu
+| STT | Họ và Tên | Github |
+|-----|-----------|--------|
+| 1| Hà Khởi Nguyên | https://github.com/ClassyAlexking |
+| 2| Hoàng Giữ Tiến Nhất | https://github.com/orgs/L02TuCa/people/HoangGiuTienNhat |
+| 3| Nguyễn Duy Thông | https://github.com/orgs/L02TuCa/people/thonqp | 
+| 4 | Đặng Minh Quang | https://github.com/Quanggatay2005|
 
 ❓ Hỗ Trợ & Liên Hệ
 Nếu bạn có bất kỳ câu hỏi nào, đừng ngần ngại:
