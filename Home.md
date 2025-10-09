@@ -15,7 +15,7 @@
 
 ---
 
-## 🎯 Mục tiêu
+## 🎯 Nhiệm vụ chính
 
 ### Vấn đề cần giải quyết
 Sinh viên thường gặp khó khăn trong việc tiếp cận các nguồn tài liệu, đề thi, bài tập một cách có hệ thống và đáng tin cậy. Việc học tập thường bị cô lập, thiếu tính cộng đồng và hỗ trợ, dẫn đến
