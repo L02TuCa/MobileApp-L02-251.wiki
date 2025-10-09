@@ -104,11 +104,11 @@ Người dùng có 3 lựa chọn chính:
 
 ➕ Trường hợp 1: ➕ Add Document
 
-### 5a. ➕ Add Document
+### 1a. ➕ Add Document
 
 - Người dùng tải lên hoặc nhập nội dung của tài liệu mới.
 
-### 6a. ✅ Confirm Addition
+### 1b. ✅ Confirm Addition
 
 - Người dùng xác nhận có muốn thêm tài liệu này hay không.
 
@@ -116,7 +116,7 @@ Người dùng có 3 lựa chọn chính:
 
 - Nếu No → quay lại 🔙 Return to Document List.
 
-### 7a. 📄 Document Added
+### 1c. 📄 Document Added
 
 - Tài liệu được thêm vào thư viện.
 
@@ -124,11 +124,11 @@ Người dùng có 3 lựa chọn chính:
 
 ✏️Trường hợp 2: ✏️ Edit Document
 
-### 5b. ✏️ Edit Document
+### 2a. ✏️ Edit Document
 
 - Người dùng chọn một tài liệu và chỉnh sửa nội dung.
 
-### 6b. ✅ Confirm Edit
+### 2b. ✅ Confirm Edit
 
 - Người dùng xác nhận có muốn lưu thay đổi hay không.
 
@@ -136,7 +136,7 @@ Người dùng có 3 lựa chọn chính:
 
 - Nếu No → quay lại 🔙 Return to Document List.
 
-### 7b.📄 Document Edited
+### 2c.📄 Document Edited
 
 - Thay đổi được lưu lại.
 
@@ -144,11 +144,11 @@ Người dùng có 3 lựa chọn chính:
 
 🗑️ Trường hợp 3: ### 🗑️ Delete Document
 
-### 5c.🗑️ Delete Document
+### 3a.🗑️ Delete Document
 
 - Người dùng chọn một tài liệu để xóa.
 
-### 6c.⚠️ Confirm Deletion
+### 3b.⚠️ Confirm Deletion
 
 - Người dùng xác nhận có muốn xóa tài liệu hay không.
 
@@ -156,7 +156,7 @@ Người dùng có 3 lựa chọn chính:
 
 - Nếu No → quay lại 🔙 Return to Document List.
 
-### 7c. ❌ Document Deleted
+### 3c. ❌ Document Deleted
 
 - Tài liệu bị xóa khỏi hệ thống.
 
