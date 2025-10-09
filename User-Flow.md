@@ -1,6 +1,8 @@
-User flow cho chức năng tìm kiếm tài liệu:
+**## 📂 User flow cho chức năng tìm kiếm tài liệu**
 
-![Search document](https://github.com/L02TuCa/MobileApp-L02-251/blob/main/user%20flow/Search_documents.jpg)
+![My First Board (1)(1)](https://github.com/L02TuCa/MobileApp-L02-251/blob/main/user%20flow/Search_documents.jpg){width="5.754861111111111in"
+height="1.332638888888889in"}
+
 
 ### 🚀 Open Document Library App
 
