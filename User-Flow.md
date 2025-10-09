@@ -7,11 +7,11 @@
 
 Người dùng mở ứng dụng quản lý/thư viện tài liệu.
 
-## 🖥️ View Library Dashboard
+### 🖥️ View Library Dashboard
 
 Hệ thống hiển thị màn hình chính (dashboard) của thư viện.
 
-## ❓ Decision: Create new document?
+### ❓ Decision: Create new document?
 
 Người dùng quyết định có muốn tạo tài liệu mới hay không.
 
