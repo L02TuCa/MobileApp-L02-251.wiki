@@ -5,11 +5,11 @@
 
 ### 🚀 Open Document Library App
 
-Người dùng mở ứng dụng quản lý/thư viện tài liệu.
+- Người dùng mở ứng dụng quản lý/thư viện tài liệu.
 
 ### 🖥️ View Library Dashboard
 
-Hệ thống hiển thị màn hình chính (dashboard) của thư viện.
+- Hệ thống hiển thị màn hình chính (dashboard) của thư viện.
 
 ### ❓ Decision: Create new document?
 
