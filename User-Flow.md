@@ -1,8 +1,9 @@
-# 📂 **User flow cho chức năng tìm kiếm tài liệu**
+# 📂 **User flow**
 
+## 📂 **User flow cho chức năng tìm kiếm tài liệu**
 ![Search Document](https://github.com/L02TuCa/MobileApp-L02-251/blob/main/user%20flow/Search_documents.jpg)
 
-## 🚀 Open Document Library App
+### 🚀 Open Document Library App
 
 Người dùng mở ứng dụng quản lý/thư viện tài liệu.
 
