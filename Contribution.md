@@ -95,8 +95,8 @@ Dự án được phát triển và duy trì bởi các thành viên sau:
 | STT | Họ và Tên | Github |
 |-----|-----------|--------|
 | 1| Hà Khởi Nguyên | https://github.com/ClassyAlexking |
-| 2| Hoàng Giữ Tiến Nhất | https://github.com/orgs/L02TuCa/people/HoangGiuTienNhat |
-| 3| Nguyễn Duy Thông | https://github.com/orgs/L02TuCa/people/thonqp | 
+| 2| Hoàng Giữ Tiến Nhất | https://github.com/HoangGiuTienNhat |
+| 3| Nguyễn Duy Thông | https://github.com/thonqp | 
 | 4 | Đặng Minh Quang | https://github.com/Quanggatay2005|
 
 ❓ Hỗ Trợ & Liên Hệ
