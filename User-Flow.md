@@ -1,5 +1,7 @@
 User flow cho chức năng tìm kiếm tài liệu:
 
+![Search document](https://github.com/L02TuCa/MobileApp-L02-251/blob/main/user%20flow/Search_documents.jpg)
+
 Open Document Library App
 
 Người dùng mở ứng dụng quản lý/thư viện tài liệu.
@@ -73,11 +75,10 @@ Return to library
 Người dùng quay lại dashboard để tiếp tục thao tác khác hoặc thoát app.
 
 
-
+---
 User flow cho chức năng quản lý tài liệu người dùng (User storage)
 
-
- 
+![User Storage](https://github.com/L02TuCa/MobileApp-L02-251/blob/main/user%20flow/User_storage.jpg)
 
 Hành vi người dùng theo diagram
 
