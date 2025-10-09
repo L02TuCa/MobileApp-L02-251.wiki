@@ -13,4 +13,4 @@ Chúng tôi hoan nghênh mọi đóng góp từ cộng đồng! Dưới đây l�
 - Clone phiên bản đã fork về máy tính cá nhân
 
 ```bash
-git clone https://github.com/<username-của-bạn>/<tên-repository>.git
+git clone [https://github.com/<username-của-bạn>/<tên-repository>.git](https://github.com/L02TuCa/MobileApp-L02-251)
