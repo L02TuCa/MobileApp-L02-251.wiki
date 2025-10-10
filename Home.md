@@ -36,7 +36,7 @@ Sinh viên thường gặp khó khăn trong việc tiếp cận các nguồn tà
 - **Mục tiêu 2:** Tạo ra một hệ thống đánh giá, bình luận và xác thực thông tin do cộng đồng đóng góp, giúp nâng cao độ tin cậy của tài liệu.
 - **Mục tiêu 3:** Đảm bảo tính bảo mật và quyền riêng tư cho người dùng, cho phép ẩn danh khi chia sẻ và kiểm soát thông tin cá nhân.
 
-### Secondary Goals (The "Nice-to-Haves")
+### Mục tiêu phụ
 - **Mục tiêu 1:** Hệ thống tự động và cộng đồng cùng kiểm duyệt để đảm bảo nội dung sạch, chất lượng.
 - **Mục tiêu 2:** Người dùng có thể lưu tài liệu yêu thích vào "kho cá nhân" để truy cập nhanh sau này.
 - **Mục tiêu 3:** Tìm kiếm dễ dàng theo từ khóa, tên môn học, mã lớp, hoặc giảng viên.
