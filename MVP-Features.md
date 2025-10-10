@@ -18,7 +18,7 @@ Phiên bản **MVP (Minimum Viable Product)** tập trung cung cấp **những t
 | **3. Duyệt & tải tài liệu (Browse & Download)** | Cao | Cao | ⭐️⭐️⭐️⭐️⭐️ | Giúp người dùng tiếp cận tài liệu do cộng đồng chia sẻ. Không thể thiếu trong bản đầu. |
 | **4. Tìm kiếm tài liệu (Search)** | Cao | Cao | ⭐️⭐️⭐️⭐️ | Nâng trải nghiệm người dùng, dễ tìm đúng nội dung cần học. Ưu tiên ngay từ đầu. |
 | **5. Gắn thẻ / phân loại theo môn học (Tagging)** | Cao | Thấp | ⭐️⭐️⭐️ | Giúp tổ chức tài liệu dễ truy cập, nhưng có thể mở rộng dần. |
-| **6. Hồ sơ cá nhân (Profile)** | Thấp | Cao | ⭐️⭐️ | Củng cố sự cá nhân hóa, cho phép người dùng xem tài liệu mình đăng, và các thông tin cơ bản của người dùng. |
+| **6. Hồ sơ cá nhân (Profile)** | Thấp | Cao | ⭐️ | Củng cố sự cá nhân hóa, cho phép người dùng xem tài liệu mình đăng, và các thông tin cơ bản của người dùng. |
 | **7. Giao diện thân thiện, tương thích đa thiết bị (User-friendly and Responsive UI)** | Cao | Cao | ⭐️⭐️⭐️⭐️ | Ứng dụng hướng đến sinh viên, nên cần dễ sử dụng trên điện thoại. |
 | **8. Trang Giới thiệu / Hướng dẫn sử dụng (About / Help Page)** | Thấp | Thấp | ⭐️⭐️ | Cung cấp thông tin ngắn gọn về mục tiêu và cách dùng ứng dụng. Dễ triển khai nhưng tăng độ tin cậy và thân thiện cho người dùng mới. |
 
