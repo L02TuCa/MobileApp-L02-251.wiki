@@ -67,15 +67,17 @@ Phiên bản **MVP (Minimum Viable Product)** tập trung cung cấp **những t
 ## 🚀 Tổng kết ưu tiên MVP
 
 **Các tính năng bắt buộc cho MVP (phiên bản đầu):**
+
 1. Đăng ký / Đăng nhập  
 2. Tải  tài liệu  
 3. Duyệt & tải tài liệu  
 4. Tìm kiếm tài liệu
 
 **Các tính năng nên có (nice-to-have):**
+
 5. Gắn thẻ theo môn học  
 6. Hồ sơ cá nhân cơ bản  
-7. Giao diện thân thiện và tương thích đa thiết bị
-8. Trang Giới thiệu / Hướng dẫn sử dụng 
+7. Giao diện thân thiện và tương thích đa thiết bị  
+8. Trang Giới thiệu / Hướng dẫn sử dụng
 
 Những tính năng này đảm bảo **ứng dụng vận hành được, phục vụ đúng mục tiêu chia sẻ tài liệu học tập** và sẵn sàng mở rộng sau khi có phản hồi người dùng thực tế.
