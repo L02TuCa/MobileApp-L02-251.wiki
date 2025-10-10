@@ -2,7 +2,7 @@
 Trang này ghi nhận mọi đóng góp cho dự án và hướng dẫn cách thức để các thành viên mới có thể tham gia phát triển.
 
 ## 🤝 Hướng Dẫn Đóng Góp
-Chúng tôi hoan nghênh mọi đóng góp từ cộng đồng! Dưới đây là quy trình để bạn có thể đóng góp cho dự án.
+Dưới đây là quy trình để bạn có thể đóng góp cho dự án.
 
 ## 📋 Quy Trình Đóng Góp
 **1. Fork Repository**
@@ -68,20 +68,20 @@ Trong PR, hãy mô tả chi tiết:
 ## ⚠️ Quy Tắc Báo Cáo Lỗi (Bug Report)
 Khi phát hiện lỗi, vui lòng tạo một Issue mới và cung cấp đầy đủ thông tin sau:
 
-* Tiêu đề: Mô tả ngắn gọn sự cố.
+* **Tiêu đề:** Mô tả ngắn gọn sự cố.
 
-* Môi trường: Hệ điều hành, phiên bản trình duyệt/thiết bị, v.v.
+* **Môi trường:** Hệ điều hành, phiên bản trình duyệt/thiết bị, v.v.
 
-* Bước tái hiện lỗi: Các bước cụ thể để tái hiện sự cố.
+* **Bước tái hiện lỗi:** Các bước cụ thể để tái hiện sự cố.
 
-* Hành vi mong đợi: Bạn mong đợi điều gì sẽ xảy ra.
+* **Hành vi mong đợi:** Bạn mong đợi điều gì sẽ xảy ra.
 
-* Hành vi thực tế: Điều gì thực sự xảy ra.
+* **Hành vi thực tế**: Điều gì thực sự xảy ra.
 
-* Ảnh chụp màn hình/Ghi log (nếu có).
+* **Ảnh chụp màn hình/Ghi log** (nếu có).
 
 ## 💡 Đề Xuất Tính Năng Mới
-Chúng tôi luôn mong muốn lắng nghe ý tưởng từ cộng đồng! Để đề xuất tính năng mới:
+Để đề xuất tính năng mới:
 
 1. Tạo một Issue mới.
 
