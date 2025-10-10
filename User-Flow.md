@@ -102,13 +102,13 @@ Người dùng có 3 lựa chọn chính:
 
 - 🗑️ **Delete (Xóa tài liệu)**
 
-➕ Trường hợp 1: ➕ Add Document
+### ➕ Trường hợp 1: ➕ Add Document
 
-### 5a. ➕ Add Document
+### ➕ Bước 5a: Add Document
 
 - Người dùng tải lên hoặc nhập nội dung của tài liệu mới.
 
-### 5b. ✅ Confirm Addition
+### ✅ Bước 5b: Confirm Addition
 
 - Người dùng xác nhận có muốn thêm tài liệu này hay không.
 
@@ -116,19 +116,19 @@ Người dùng có 3 lựa chọn chính:
 
 - Nếu No → quay lại 🔙 Return to Document List.
 
-### 5c. 📄 Document Added
+### 📄 Bước 5c: Document Added
 
 - Tài liệu được thêm vào thư viện.
 
 - Hệ thống quay về 🔙 Return to Document List.
 
-✏️Trường hợp 2: ✏️ Edit Document
+### ✏️Trường hợp 2: ✏️ Edit Document
 
-### 6a. ✏️ Edit Document
+### ✏️ Bước 6a: Edit Document
 
 - Người dùng chọn một tài liệu và chỉnh sửa nội dung.
 
-### 6b. ✅ Confirm Edit
+### ✅ Bước 6b: Confirm Edit
 
 - Người dùng xác nhận có muốn lưu thay đổi hay không.
 
@@ -136,19 +136,19 @@ Người dùng có 3 lựa chọn chính:
 
 - Nếu No → quay lại 🔙 Return to Document List.
 
-### 6c.📄 Document Edited
+### 📄 Bước 6c: Document Edited
 
 - Thay đổi được lưu lại.
 
 - Quay về 🔙 Return to Document List.
 
-🗑️ Trường hợp 3: ### 🗑️ Delete Document
+### 🗑️ Trường hợp 3: 🗑️ Delete Document
 
-### 7a.🗑️ Delete Document
+### 🗑️ Bước 7a: Delete Document
 
 - Người dùng chọn một tài liệu để xóa.
 
-### 7b.⚠️ Confirm Deletion
+### ⚠️ Bước 7b:Confirm Deletion
 
 - Người dùng xác nhận có muốn xóa tài liệu hay không.
 
@@ -156,7 +156,7 @@ Người dùng có 3 lựa chọn chính:
 
 - Nếu No → quay lại 🔙 Return to Document List.
 
-### 7c. ❌ Document Deleted
+### ❌ Bước 7c:Document Deleted
 
 - Tài liệu bị xóa khỏi hệ thống.
 
