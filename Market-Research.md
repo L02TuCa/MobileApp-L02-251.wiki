@@ -1,4 +1,4 @@
-# 📊 Phân Tích Thị Trường & Đối Thủ Cạnh Tranh
+# 📊 Market Research
 
 ## 🔍 Nghiên Cứu Sản Phẩm Tương Tự
 
