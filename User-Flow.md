@@ -148,7 +148,7 @@ Người dùng có 3 lựa chọn chính:
 
 - Người dùng chọn một tài liệu để xóa.
 
-### ⚠️ Bước 7b:Confirm Deletion
+### ⚠️ Bước 7b: Confirm Deletion
 
 - Người dùng xác nhận có muốn xóa tài liệu hay không.
 
@@ -156,7 +156,7 @@ Người dùng có 3 lựa chọn chính:
 
 - Nếu No → quay lại 🔙 Return to Document List.
 
-### ❌ Bước 7c:Document Deleted
+### ❌ Bước 7c: Document Deleted
 
 - Tài liệu bị xóa khỏi hệ thống.
 
