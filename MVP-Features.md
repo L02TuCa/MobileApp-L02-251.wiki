@@ -1,6 +1,6 @@
 # 🧩 MVP Features
 
-![MVP Features](https://github.com/L02TuCa/MobileApp-L02-251/blob/main/MVP_feature.png)
+![MVP Features](https://github.com/L02TuCa/MobileApp-L02-251/blob/tiennhat-prepare-mvp-features/MVP_feature.jpg)
 
 ## 🎯 Mục tiêu của MVP
 Phiên bản **MVP (Minimum Viable Product)** tập trung cung cấp **những tính năng cốt lõi nhất** giúp người dùng:
