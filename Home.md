@@ -6,7 +6,7 @@
 
 ## 🚀 Links
 - [Repository](https://github.com/L02TuCa/MobileApp-L02-251)
-- [Documentation Home](https://github.com/L02TuCa/MobileApp-L02-251/wiki)
+- [Home](https://github.com/L02TuCa/MobileApp-L02-251/wiki)
 - [Market Research](https://github.com/L02TuCa/MobileApp-L02-251/wiki/Market-Research)
 - [Business Canvas](https://github.com/L02TuCa/MobileApp-L02-251/wiki/Business-Canvas)
 - [MVP Features](https://github.com/L02TuCa/MobileApp-L02-251/wiki/MVP-Features)
