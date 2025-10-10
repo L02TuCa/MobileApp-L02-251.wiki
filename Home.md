@@ -11,7 +11,7 @@
 - [Business Canvas](https://github.com/L02TuCa/MobileApp-L02-251/wiki/Business-Canvas)
 - [MVP Features](https://github.com/L02TuCa/MobileApp-L02-251/wiki/MVP-Features)
 - [User Flow](https://github.com/L02TuCa/MobileApp-L02-251/wiki/User-Flow)
-- [Contribution](Contributing-Guide)
+- [Contribution](https://github.com/L02TuCa/MobileApp-L02-251/wiki/Contribution)
 
 ---
 
